@@ -1,6 +1,6 @@
 # C 语言算法和数据结构练习
 
-> 作者：巫伟鑫
+> 作者：lanyunayue
 > 开始时间：2024年3月
 > 最后更新：2025年4月
 > 状态：持续更新中 🚧
@@ -274,7 +274,7 @@ gcc -o insert_sort sorting/insert_sort.c -std=c99
 
 ## 关于作者
 
-巫伟鑫 | 深圳信息职业技术大学 | 智能网联汽车工程技术（鸿蒙班）
+lanyunayue
 
 📧 wwxwuweixin@qq.com | 🌐 github.com/lanyunayue
 
